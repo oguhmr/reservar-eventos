@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react'
+import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { supabase } from '../../lib/supabase'
 import { format } from 'date-fns'
@@ -94,8 +94,8 @@ export default function AdminEvents() {
                                     <td className="py-4 text-gray-600">{event.total_seats}</td>
                                     <td className="py-4">
                                         <span className={`px-2 py-1 rounded-full text-xs ${event.is_active
-                                                ? 'bg-green-100 text-green-700'
-                                                : 'bg-gray-100 text-gray-600'
+                                            ? 'bg-green-100 text-green-700'
+                                            : 'bg-gray-100 text-gray-600'
                                             }`}>
                                             {event.is_active ? 'Activo' : 'Inactivo'}
                                         </span>

@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react'
+import { useState, useEffect } from 'react'
 import { supabase } from '../lib/supabase'
 import { cn } from '../lib/utils'
 
@@ -30,7 +30,7 @@ export default function SeatMap({ eventId, onSeatSelect, selectedSeats, readOnly
 
     const loadSeats = async () => {
         setLoading(true)
-        const { data, error } = await supabase
+        const { data } = await supabase
             .from('seats')
             .select('*')
             .eq('event_id', eventId)

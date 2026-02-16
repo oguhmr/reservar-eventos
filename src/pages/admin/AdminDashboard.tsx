@@ -30,7 +30,8 @@ function AdminHome() {
     )
 }
 
-function FamiliesList() { return <div>Lista de Familias (TODO)</div> }
+// function FamiliesList() { return <div>Lista de Familias (TODO)</div> }
+
 
 export default function AdminDashboard() {
     const navigate = useNavigate()

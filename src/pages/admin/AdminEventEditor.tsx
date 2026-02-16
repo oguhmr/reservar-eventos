@@ -31,7 +31,7 @@ export default function AdminEventEditor() {
 
     const loadEvent = async (eventId: string) => {
         setLoading(true)
-        const { data, error } = await supabase.from('events').select('*').eq('id', eventId).single()
+        const { data } = await supabase.from('events').select('*').eq('id', eventId).single()
         if (data) {
             setFormData({
                 name: data.name,

@@ -1,6 +1,6 @@
-import React, { useState } from 'react'
+import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
-import { useAuth } from '../context/AuthContext'
+// import { useAuth } from '../context/AuthContext'
 import { useFamily } from '../context/FamilyContext'
 import { supabase } from '../lib/supabase'
 import { Lock, Ticket, Users } from 'lucide-react'
@@ -10,8 +10,8 @@ const TabButton = ({ active, onClick, children }: any) => (
     <button
         onClick={onClick}
         className={`flex-1 py-3 text-sm font-medium transition-colors ${active
-                ? 'border-b-2 border-pastel-blue text-pastel-blue'
-                : 'text-gray-500 hover:text-gray-700'
+            ? 'border-b-2 border-pastel-blue text-pastel-blue'
+            : 'text-gray-500 hover:text-gray-700'
             }`}
     >
         {children}
@@ -28,7 +28,7 @@ export default function Login() {
 
     const navigate = useNavigate()
     const { login: familyLogin } = useFamily()
-    const { isAdmin } = useAuth()
+    // const { isAdmin } = useAuth()
 
     // Clean implementation of Admin Login
     const handleAdminLogin = async (e: React.FormEvent) => {
